@@ -1,6 +1,7 @@
 # AchieveIt Public Trust Center
 <!-- FEDRAMP_20X_SOURCE_OF_TRUTH_BEGIN
 {
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
     "fedRampPackageId": "FR2106555313",
     "providerName": "AchieveIt Online, LLC",
